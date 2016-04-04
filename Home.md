@@ -1,4 +1,4 @@
-Welcome to the dsrc-radar-collision-avoidance wiki!
+****Welcome to the dsrc-radar-collision-avoidance wiki!
 
 This section will contain all of the setup instructions, documentation for our code, and any questions that there are for our project. The software written for this project has been developed and compiled on systems running Ubuntu 14.04 LTS with GCC 4.8.X. The first step for getting the combined DSRC/radar system to work on your machine is to clone the git repository. To clone the repository, run the following command from terminal.
 
@@ -22,17 +22,17 @@ This section contains a list of known bugs for the system that we have not yet h
 
 This section contains a bunch of frequently asked questions about our project.
 
-1. Can this project log radar + DSRC messages (both Tx and Rx)?
+**Can this project log radar + DSRC messages (both Tx and Rx)?**
 
 Yes the software can do all of that - although much of the content of the DSRC BSMs is currently empty due to issues with non-standardized representations of that data on vehicles. We currently only populate GPS related fields + speed in the packets. We have done some research on collecting the rest of the information but it is vehicle specific and we don't want to write code that will only work for the 2010 Prius that we are using. Just something to be aware of.
 
-2. What's the best way to use the code to generate the combined logs?
+**What's the best way to use the code to generate the combined logs?**
 
 If you just run `python main.py` with all of the hardware setup properly it will automatically generate logs into the logs/dsrc.log and logs/radar.log directories. It is worth noting that we are pretty much constantly changing this codebase right now so we are likely to break things pretty frequently. We have at least one known issue with the way we decode track width from the radar that still needs to be resolved. There are likely more fields which we are incorrectly decoding as well - we still have much of our testing left to do.
 
 The process for getting the DSRC "setup properly" is slightly involved - check the dsrc_connect.sh script to see the steps you have to run. That script might work, but some of the error handling is poor so it will fail silently so I would recommend doing it by hand. Our radar interface will also only work with the completely black radars (not the one you have been using).
 
-3. How do you set up the system with a computer?
+**How do you set up the system with a computer?**
 
 I think I explained most of the software side of this at part of #2. The only other major thing you will need to do software-wise is ensure you have all of the Kvaser drivers setup. There are instructions for how to do this on linux in the repository - otherwise you can download/install the windows version from Kvaser's website (which I presume you have already done). You do not need to worry about installing OpenCV in order to collect logs - that is just for the visualization stuff we are doing and I believe we have it properly setup at this point that you can still run everything (other than the visualization) fine without OpenCV installed.
 
