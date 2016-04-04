@@ -12,6 +12,8 @@ This section explains how to setup the hardware and software required to use our
 
 [Cohda DSRC Installation Guide]
 
+[OpenCV Installation Guide](https://github.com/rsyvarth/dsrc-radar-collision-avoidance/wiki/OpenCV-Installation-Guide)
+
 # Bugs
 
 This section contains a list of known bugs for the system that we have not yet had time to fix.
