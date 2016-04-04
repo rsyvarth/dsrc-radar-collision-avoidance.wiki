@@ -2,7 +2,7 @@
 
 This section documents how to get the Cohda DSRC module up and running on your machine. Ideally, connecting to the DSRC module should be as simple as running the following commands.
 
-``` base
+``` bash
 cd /path/to/repo
 ./dsrc-connect.sh
 ```
