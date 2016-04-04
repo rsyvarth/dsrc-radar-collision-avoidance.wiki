@@ -14,6 +14,12 @@ This section explains how to setup the hardware and software required to use our
 
 [OpenCV Installation Guide](https://github.com/rsyvarth/dsrc-radar-collision-avoidance/wiki/OpenCV-Installation-Guide)
 
+# Code Documentation
+
+The documentation for all of the source code that we have written can be found at the following link.
+
+[Source code documentation](http://dsrc-radar-collision-avoidance.readthedocs.org/en/latest/)
+
 # Bugs
 
 This section contains a list of known bugs for the system that we have not yet had time to fix.
