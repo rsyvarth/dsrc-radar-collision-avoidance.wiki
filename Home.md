@@ -8,7 +8,8 @@ This section will contain all of the setup instructions, documentation for our c
 
 This section explains how to setup the hardware and software required to use our combined DSRC/radar system. Follow the links below to setup the Kvaser LeafLight v2 Drivers/Delphi ESR Radar module, and the Cohda DSRC wireless module.
 
-[Kvaser Drivers/Radar Installation Guide]
+[Kvaser Drivers/Radar Installation Guide](https://github.com/rsyvarth/dsrc-radar-collision-avoidance/wiki/Radar-Installation-Guide)
+
 [Cohda DSRC Module Installation Guide]
 
 # Bugs
