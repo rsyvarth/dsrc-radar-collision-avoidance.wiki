@@ -5,7 +5,7 @@ Ryan Meek (rjm3263),
 Kevin Rosen (kwr357),
 Robert Syvarth (rs42999) 
 Phillip Lemons (),
-Jon Reynolds (),
+Jon Reynolds (jar6493),
 
 The University of Texas at Austin,
 Electrical and Computer Engineering,
