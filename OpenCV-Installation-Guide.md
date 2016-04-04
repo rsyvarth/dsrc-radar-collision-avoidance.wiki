@@ -7,7 +7,10 @@ you don't then run `sudo pip install virtualenv`
 To install openCV for this project, all you have to do is go to the opencv
 directory and run the following command.
 
-`./install.sh`
+``` bash
+cd /path/to/repo/opencv
+./install.sh
+```
 
 ## Known issues with the Install script
 
