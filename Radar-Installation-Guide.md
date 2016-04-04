@@ -13,7 +13,7 @@ cloned into this repository.
 Once the drivers have been downloaded on on a linux distribution, run the
 following commands in order to install the derivers on your machine.
 
-```bash
+``` bash
 cd /path/to/repo/linuxcan
 sudo make install
 ```
