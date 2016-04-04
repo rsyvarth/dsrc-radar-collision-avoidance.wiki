@@ -10,7 +10,7 @@ This section explains how to setup the hardware and software required to use our
 
 [Kvaser Drivers/Radar Installation Guide](https://github.com/rsyvarth/dsrc-radar-collision-avoidance/wiki/Radar-Installation-Guide)
 
-[Cohda DSRC Module Installation Guide]
+[Cohda DSRC Installation Guide]
 
 # Bugs
 
