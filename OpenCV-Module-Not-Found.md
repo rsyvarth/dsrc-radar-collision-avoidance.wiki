@@ -1,6 +1,6 @@
 # import cv2 module not found
 There is a common bug found with the installation script. If you open up a
-python shell and run the following command.
+python shell and run the following command. It is related to the fact that OpenCV wants to take over your computer, and we want OpenCV to run from inside a virtual environment so that we have better dependency management for this project.
 
 ``` python
 import cv2
