@@ -1,4 +1,4 @@
-**Welcome to the dsrc-radar-collision-avoidance wiki!**
+# Welcome!
 
 This section will contain all of the setup instructions, documentation for our code, and any questions that there are for our project. The software written for this project has been developed and compiled on systems running Ubuntu 14.04 LTS with GCC 4.8.X. The first step for getting the combined DSRC/radar system to work on your machine is to clone the git repository. To clone the repository, run the following command from terminal.
 
