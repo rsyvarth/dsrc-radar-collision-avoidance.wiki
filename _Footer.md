@@ -7,6 +7,6 @@ Robert Syvarth (rs42999)
 Phillip Lemons (),
 Jon Reynolds (),
 
-University of Texas @ Austin,
+University of Texas at Austin,
 Electrical and Computer Engineering,
 Spring 2016
